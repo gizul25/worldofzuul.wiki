@@ -1,0 +1,8 @@
+Week 37
+Monday - Project Work
+Place: Software Hub
+Time: 14:00
+Preparation: Semester project description reading
+Agenda: meeting everyone, understanding of the framework, general project idea, UN goal research, module 1 and 2, GitHub account creation
+Present: 6/6
+Minutes:
