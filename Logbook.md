@@ -16,4 +16,18 @@ Preparation: Ideas
 Agenda: Creating a poster, research, article collection, writing problem analysis and background, game name idea research
 Present: 6/6
 Minutes: 120 minutes
+
+Friday - Supervisor Meeting
+Place: Software Hub
+Time: 14:45
+Agenda: Supervisor and group contracts, poster progress discussion
+Present: 5/6
+Minutes: 30 minutes
+
+Week 40
+Monday - Project Work
+Place: Software Hub
+Agenda: Finishing a poster, module 3 and 4
+Present: 6/6
+Minutes: 165 minutes
 ```
