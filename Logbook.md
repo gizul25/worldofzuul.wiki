@@ -30,4 +30,11 @@ Place: Software Hub
 Agenda: Finishing a poster, module 3 and 4
 Present: 6/6
 Minutes: 165 minutes
+
+Week 41
+Monday - Project Work
+Place: Software Hub
+Agenda: Game narrative details, theme, backstory, further topic research
+Present: 5/6
+Minutes: 180 minutes
 ```
