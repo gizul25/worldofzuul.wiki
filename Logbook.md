@@ -37,4 +37,18 @@ Place: Software Hub
 Agenda: Game narrative details, theme, backstory, further topic research
 Present: 5/6
 Minutes: 180 minutes
+
+Thursday - Supervisor Meeting
+Place: Software Hub
+Agenda: Discussing project
+Present: 4/6
+Minutes: 30 minutes
+
+Week 43
+Monday - Project Work
+Place: Software Hub
+Agenda: Report writing
+Present: 4/6
+Minutes: 150 minutes
+
 ```
