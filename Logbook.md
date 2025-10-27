@@ -51,4 +51,17 @@ Agenda: Report writing
 Present: 4/6
 Minutes: 150 minutes
 
+Thursday - Supervisor Meeting
+Place: Software Hub
+Agenda: Progress report & idea sharing
+Present: 2/6
+Minutes: 30 minutes
+
+Week 44
+Monday - Project Work
+Place: Software Hub
+Agenda: Room, task, NPC creation. Everyone setting up Git & GitHub locally and creating NPC C# classes. 
+Present: 6/6
+Minutes: 180 minutes
+
 ```
