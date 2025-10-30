@@ -64,4 +64,10 @@ Agenda: Room, task, NPC creation. Everyone setting up Git & GitHub locally and c
 Present: 6/6
 Minutes: 180 minutes
 
+Thursday - Project Work
+Place: Software Hub
+Agenda: Implementing rooms, commands. Code refactor. More project report writing incl. analysis, abstract, introduction, etc.
+Present: 6/6
+Minutes: 200 minutes
+
 ```
