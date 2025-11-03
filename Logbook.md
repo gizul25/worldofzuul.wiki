@@ -70,4 +70,16 @@ Agenda: Implementing rooms, commands. Code refactor. More project report writing
 Present: 6/6
 Minutes: 200 minutes
 
+Week 45
+Monday - Project Work
+Place: Software Hub
+Agenda: Items, actions, vents navigation system. Polishing up code. Finishing up iteration #1 of the report. Polishing report.
+Present: 5/6
+Minutes: 230 minutes
+
+Monday - Supervisor Meeting
+Place: Online
+Agenda: Progress status, Midterm seminar submission
+Present: 5/6
+Minutes: 20 minutes
 ```
