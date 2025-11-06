@@ -82,4 +82,10 @@ Place: Online
 Agenda: Progress status, Midterm seminar submission
 Present: 5/6
 Minutes: 20 minutes
+
+Thursday - Project Work
+Place: Software Hub
+Agenda: Action, quest & item improvements. Preparing for the midterm seminar presentation.
+Present: 6/6
+Minutes: 80 minutes
 ```
