@@ -88,4 +88,11 @@ Place: Software Hub
 Agenda: Action, quest & item improvements. Preparing for the midterm seminar presentation.
 Present: 6/6
 Minutes: 80 minutes
+
+Week 46
+Monday - Project Work
+Place: Software Hub
+Agenda: More actions, multiple endings, code documentation.
+Present: 5/6
+Minutes: 210 minutes
 ```
