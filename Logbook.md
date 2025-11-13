@@ -95,4 +95,10 @@ Place: Software Hub
 Agenda: More actions, multiple endings, code documentation.
 Present: 5/6
 Minutes: 210 minutes
+
+Thursday - Project Work
+Place: Software Hub
+Agenda: Game narrative, more tasks, writing report, unit tests.
+Present: 5/6
+Minutes: 240 minutes
 ```
