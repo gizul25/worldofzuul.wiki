@@ -101,4 +101,11 @@ Place: Software Hub
 Agenda: Game narrative, more tasks, writing report, unit tests.
 Present: 5/6
 Minutes: 240 minutes
+
+Week 47
+Monday - Project Work
+Place: Software Hub
+Agenda: Finishing all the tasks, extensive E2E testing, source code polishing, writing iteration 2 and conclusion, finishing up report
+Present: 5/6
+Minutes: 200 minutes
 ```
