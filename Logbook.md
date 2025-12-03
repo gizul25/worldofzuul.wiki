@@ -108,4 +108,18 @@ Place: Software Hub
 Agenda: Finishing all the tasks, extensive E2E testing, source code polishing, writing iteration 2 and conclusion, finishing up report
 Present: 5/6
 Minutes: 200 minutes
+
+Week 48
+Monday - Amir Meeting
+Place: Software Hub
+Agenda: Project feedback
+Present: 6/6
+Minutes: 30 minutes
+
+Week 49
+Monday - Project Work
+Place: Software Hub
+Agenda: Implementing project feedback and polishing the project
+Present: 3/6
+Minutes: 180 minutes
 ```
