@@ -122,4 +122,11 @@ Place: Software Hub
 Agenda: Implementing project feedback and polishing the project
 Present: 3/6
 Minutes: 180 minutes
+
+Week 50
+Tuesday - Supervisor Meeting
+Place: MS Teams
+Agenda: Wrapping up the project submission
+Present: 5/6
+Minutes: 15 minutes
 ```
